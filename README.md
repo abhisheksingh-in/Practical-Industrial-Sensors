@@ -48,3 +48,29 @@ Open a chapter for a guide to its examples, units and output files. Scripts 01�
 These are educational simulations. They do not operate equipment or validate industrial safeguards. Use the book for the assumptions and limits of each model.
 
 The author's permission for the example scripts covers personal study, classroom teaching and internal evaluation. Keep the source attribution with shared teaching copies. This repository does not include the book manuscript.
+
+## 📚 Get the Book
+
+### Practical Industrial Sensors: From Field Transducers to Smart Factories
+
+**Author: Abhishek Singh**
+
+Explore industrial sensors, instrumentation, signal conditioning,
+factory automation, IIoT, predictive maintenance and Industry 4.0
+through practical examples and Python programming.
+
+The complete book includes:
+
+- 312 pages across 20 chapters
+- 120 tested Python programs with outputs
+- 100 technical graphs
+- Practical industrial case studies
+- Numerical exercises and worked solutions
+
+This repository provides the companion Python source codes.
+For detailed theoretical explanations, engineering concepts
+and practical applications, get your copy of the complete book.
+
+[![Buy on Google Play Books](https://img.shields.io/badge/Buy_on-Google_Play_Books-4285F4?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/books/details?id=jLNHEgAAQBAJ)
+
+👉 [Buy the Book on Google Play Books](https://play.google.com/store/books/details?id=jLNHEgAAQBAJ)
