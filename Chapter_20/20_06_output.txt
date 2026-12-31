@@ -1,0 +1,6 @@
+fill 1 24000
+fill 0.6 2400
+count 1 11100
+count 0.6 2100
+motor 1 21000
+motor 0.6 -4200
